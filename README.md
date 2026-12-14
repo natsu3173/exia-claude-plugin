@@ -27,13 +27,13 @@ only the business units and screens that your roles in Exinnov open.
 **Claude (web, desktop and Cowork).** Once Exinnov is listed in Claude's
 directory, search for Exinnov under Connectors or Plugins. You can also go to
 Customize › Plugins › Add › Add marketplace, enter `natsu3173/exia-claude-plugin`, and install
-**exia**.
+**exinnov**.
 
 **Claude Code.**
 
 ```
 /plugin marketplace add natsu3173/exia-claude-plugin
-/plugin install exia@exinnov
+/plugin install exinnov@exinnov
 ```
 
 The first time Claude uses Exinnov, it opens the Exinnov approval page. Sign
