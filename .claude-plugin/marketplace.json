@@ -1,0 +1,36 @@
+{
+  "name": "exinnov",
+  "owner": {
+    "name": "Exinov Corporation",
+    "email": "admin@exinnovph.com",
+    "url": "https://exinnovph.app"
+  },
+  "metadata": {
+    "description": "Exia's skills and the Exinnov connector for Claude."
+  },
+  "plugins": [
+    {
+      "name": "exia",
+      "source": "./plugins/exia",
+      "description": "Exinnov skills for Claude through your company's Exinnov connector: reports and dashboards, setup, petty cash, inventory setup and chart of accounts, Sales, IMS, Fixed Assets, Hotel, Automotive and School records as drafts you check, bank reconciliation, BIR reports, books checks, PDFs and slides in your business unit's colours, and signing out or switching to another company or account.",
+      "category": "productivity",
+      "keywords": [
+        "exia",
+        "exinnov",
+        "accounting",
+        "reports",
+        "inventory",
+        "sales",
+        "hotel",
+        "automotive",
+        "school",
+        "fixed-assets",
+        "bank-reconciliation",
+        "bir",
+        "drafts",
+        "documents"
+      ],
+      "homepage": "https://exinnovph.app"
+    }
+  ]
+}
