@@ -55,6 +55,7 @@ person, ask Claude "sign me out of Exinnov" (skill `exia-switch-account`).
 - `exia-fixed-assets`: Use for Exinnov Fixed Assets work.
 - `exia-hotel`: Use for Exinnov Hotel work.
 - `exia-inventory`: Use for Exinnov inventory (IMS) work.
+- `exia-investors`: Use for Exinnov Investors work.
 - `exia-report-fixes`: Use when the person wants Exinnov's statements or reports made right, or modules reconciled with the books.
 - `exia-reports`: Use when the person asks about figures in Exinnov.
 - `exia-sales`: Use for Exinnov Sales work.
